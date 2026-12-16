@@ -12,6 +12,7 @@ The engine code (`engine/`) and job prompts (`prompts/`) are generic. Everything
 | `format-and-hook-library.md` | Reel series, LinkedIn formats, hook bank, quality checklist. | Drive doc |
 | `learnings.md` | What our own numbers have proven (max 15 rules). | Drive doc |
 | `assets/` | Logo and the Plus Jakarta Sans font (SIL Open Font License, see `assets/fonts/OFL.txt`). | project files `logo/` |
+| `docs/` | Inventory of every part and where it lives; architecture flowchart. | — |
 | `specs/` | Content specs the renderer turns into reels and carousels (week 1 examples). | Producer job output |
 | `captions/` | Captions per week. | Producer job output |
 
