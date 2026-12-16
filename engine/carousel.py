@@ -1,8 +1,14 @@
+"""LinkedIn carousel builder: spec JSON -> multi-page PDF plus a cover JPG.
+
+Usage: python3 engine/carousel.py spec.json out.pdf
+Brand look and website come from config/brand.json.
+"""
 import json, sys, os
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from render import font, wrap, LOGO, TEAL, NAVY, GOLD
-W, H = 1080, 1350
+from brand import BRAND
+W, H = BRAND['carousel']['width'], BRAND['carousel']['height']
 def grad():
     im = Image.linear_gradient('L').resize((W, H)).rotate(0)
     a = Image.new('RGB', (W, H), TEAL); b = Image.new('RGB', (W, H), NAVY)
@@ -28,7 +34,7 @@ def build(spec, out):
             y = text_block(d, s['title'], font(64), 90, 320, W - 180, NAVY)
             text_block(d, s['body'], font(38, 500), 90, y + 36, W - 180, (40, 60, 80), 1.45)
             im.alpha_composite(Image.open(LOGO).resize((70, 70)), (90, H - 130))
-            d.text((180, H - 95), 'arrowjanitorservice.com', font=font(30, 600), fill=NAVY, anchor='lm')
+            d.text((180, H - 95), BRAND['website'], font=font(30, 600), fill=NAVY, anchor='lm')
         d.text((W - 90, H - 95), f'{i+1}/{n}', font=font(30, 600), fill=(150, 160, 170) if s.get('kind') not in ('title','cta') else (220,235,240), anchor='rm')
         pages.append(im.convert('RGB'))
     pages[0].save(out, save_all=True, append_images=pages[1:], resolution=150)

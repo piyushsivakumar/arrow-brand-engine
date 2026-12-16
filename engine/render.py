@@ -1,10 +1,11 @@
-"""Arrow reel renderer (Tier 1, free).
+"""Reel renderer (Tier 1, free). Brand look and wording come from config/brand.json.
 
-Usage: python3 render.py spec.json out_dir
+Usage: python3 engine/render.py spec.json out_dir [--no-voice]
+  --no-voice  skip the Kokoro voice and use silence (quick previews, no model files needed)
 Spec: {"id": "W01-R1", "voice": "af_heart", "music": null,
        "beats": [{"text": "On-screen text", "vo": "Spoken line or empty",
                   "query": "pexels search terms", "clip": "optional local path", "min": 1.8}],
-       "cta": "Get a quote at arrowjanitorservice.com"}
+       "cta": "Call to action for the end card (default: brand.json default_cta)"}
 Stock clips come from Pexels when PEXELS_API_KEY is set; otherwise a branded
 gradient background is used (preview mode).
 """
@@ -12,10 +13,15 @@ import json, os, subprocess, sys, textwrap, urllib.request, urllib.parse, random
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONT = os.path.join(HERE, 'fonts', 'PlusJakartaSans.ttf')
-LOGO = os.path.join(HERE, 'arrow-logo-transparent.png')
-W, H, FPS = 1080, 1920, 30
-TEAL, NAVY, GOLD = (15, 181, 174), (19, 49, 92), (255, 183, 3)
+sys.path.insert(0, HERE)
+from brand import BRAND
+
+FONT = BRAND['font_path']
+LOGO = BRAND['logo_path']
+W, H, FPS = BRAND['reel']['width'], BRAND['reel']['height'], BRAND['reel']['fps']
+# TEAL/NAVY/GOLD keep their old names inside the code; the values come from config.
+TEAL, NAVY, GOLD = BRAND['rgb']['primary'], BRAND['rgb']['secondary'], BRAND['rgb']['accent']
+BEAT_BOX = BRAND['rgb'].get('beat_box', (10, 25, 45))
 USED = os.path.join(HERE, 'used_clips.json')
 
 
@@ -52,7 +58,7 @@ def pexels_clip(query, dest):
     used = set(json.load(open(USED))) if os.path.exists(USED) else set()
     url = 'https://api.pexels.com/videos/search?' + urllib.parse.urlencode(
         {'query': query, 'orientation': 'portrait', 'per_page': 15, 'size': 'medium'})
-    req = urllib.request.Request(url, headers={'Authorization': key, 'User-Agent': 'arrow-reels/1.0'})
+    req = urllib.request.Request(url, headers={'Authorization': key, 'User-Agent': BRAND.get('pexels_user_agent', 'brand-reels/1.0')})
     data = json.load(urllib.request.urlopen(req, timeout=30))
     for v in data.get('videos', []):
         if v['id'] in used or v.get('duration', 0) < 3:
@@ -92,7 +98,7 @@ def overlay(text, path, hook=False, idx=None):
         lh = int(f.size * 1.18)
         bh = lh * len(lines) + 64
         top = 330 if hook else 380
-        box = Image.new('RGBA', (W - 120, bh), (*(NAVY if hook else (10, 25, 45)), 215))
+        box = Image.new('RGBA', (W - 120, bh), (*(NAVY if hook else BEAT_BOX), 215))
         m = Image.new('L', box.size, 0)
         ImageDraw.Draw(m).rounded_rectangle((0, 0, *box.size), 34, fill=255)
         im.paste(box, (60, top), m)
@@ -115,8 +121,8 @@ def end_card(path, cta):
     lg = Image.open(LOGO).resize((300, 300))
     im.alpha_composite(lg, ((W - 300) // 2, 520))
     d = ImageDraw.Draw(im)
-    d.text((W // 2, 930), 'Arrow Janitor Service', font=font(72), fill='white', anchor='mm')
-    d.text((W // 2, 1020), 'Quality and reliability come first.', font=font(44, 500), fill=(230, 245, 245), anchor='mm')
+    d.text((W // 2, 930), BRAND['name'], font=font(72), fill='white', anchor='mm')
+    d.text((W // 2, 1020), BRAND['tagline'], font=font(44, 500), fill=(230, 245, 245), anchor='mm')
     f = font(50)
     lines = wrap(d, cta, f, W - 200)
     y = 1180
@@ -125,18 +131,18 @@ def end_card(path, cta):
     im.convert('RGB').save(path)
 
 
-def render(spec, out):
+def render(spec, out, voice=True):
     out = os.path.abspath(out); os.makedirs(out, exist_ok=True)
     tmp = os.path.join(out, 'tmp'); os.makedirs(tmp, exist_ok=True)
-    sys.path.insert(0, HERE)
-    from tts import say
+    if voice:
+        from tts import say
     bg = os.path.join(tmp, 'bg.png'); gradient(bg)
     parts, credits = [], []
     for i, b in enumerate(spec['beats']):
         wav = os.path.join(tmp, f'v{i}.wav')
         dur = b.get('min', 1.8)
-        if b.get('vo'):
-            dur = max(dur, say(b['vo'], wav, spec.get('voice', 'af_heart')) + 0.25)
+        if voice and b.get('vo'):
+            dur = max(dur, say(b['vo'], wav, spec.get('voice', BRAND['voice']['default_voice'])) + 0.25)
         else:
             run(['ffmpeg', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono', '-t', str(dur), wav])
         clip = b.get('clip')
@@ -157,9 +163,9 @@ def render(spec, out):
              '-t', f'{dur:.2f}', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-crf', '21',
              '-c:a', 'aac', '-ar', '44100', '-ac', '2', seg])
         parts.append(seg)
-    ec = os.path.join(tmp, 'end.png'); end_card(ec, spec.get('cta', 'Get a quote at arrowjanitorservice.com'))
+    ec = os.path.join(tmp, 'end.png'); end_card(ec, spec.get('cta', BRAND['default_cta']))
     seg = os.path.join(tmp, 'send.mp4')
-    run(['ffmpeg', '-y', '-loop', '1', '-i', ec, '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-t', '2.0',
+    run(['ffmpeg', '-y', '-loop', '1', '-i', ec, '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-t', str(BRAND['reel'].get('end_card_seconds', 2.0)),
          '-vf', f'fps={FPS},setsar=1', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'veryfast', '-c:a', 'aac', seg])
     parts.append(seg)
     lst = os.path.join(tmp, 'list.txt')
@@ -177,4 +183,5 @@ def render(spec, out):
 
 
 if __name__ == '__main__':
-    print(render(json.load(open(sys.argv[1])), sys.argv[2]))
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    print(render(json.load(open(args[0])), args[1], voice='--no-voice' not in sys.argv))
