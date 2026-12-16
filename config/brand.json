@@ -1,0 +1,24 @@
+{
+  "_about": "Arrow-specific look and wording used by the renderer. Change these, not the engine code. Source: Brand Bible section 6 (Drive).",
+  "name": "Arrow Janitor Service",
+  "website": "arrowjanitorservice.com",
+  "tagline": "Quality and reliability come first.",
+  "default_cta": "Get a quote at arrowjanitorservice.com",
+  "colours": {
+    "primary": "#0fb5ae",
+    "secondary": "#13315c",
+    "accent": "#ffb703",
+    "beat_box": "#0a192d"
+  },
+  "font": "assets/fonts/PlusJakartaSans.ttf",
+  "logo": "assets/logo.png",
+  "voice": {
+    "engine": "kokoro",
+    "default_voice": "af_heart",
+    "speed": 1.08,
+    "lang": "en-us"
+  },
+  "reel": {"width": 1080, "height": 1920, "fps": 30, "end_card_seconds": 2.0},
+  "carousel": {"width": 1080, "height": 1350},
+  "pexels_user_agent": "arrow-reels/1.0"
+}

@@ -1,0 +1,9 @@
+{"id":"W01-R1","series":"S3","voice":"af_heart","cta":"Turnover cleaning in Barrie and cottage country. Get a quote at arrowjanitorservice.com",
+"beats":[
+{"text":"Guests notice these 5 things in the first minute","vo":"Your guests notice these five things before they even unpack.","query":"open apartment door entrance","min":2.2},
+{"n":1,"text":"The smell when the door opens","vo":"One. The smell when the door opens.","query":"bright clean living room"},
+{"n":2,"text":"A single hair in the bathroom","vo":"Two. A single hair in the bathroom.","query":"clean white bathroom sink"},
+{"n":3,"text":"The bed: crisp, tight, no marks","vo":"Three. The bed. Crisp, tight, no marks.","query":"making bed white sheets"},
+{"n":4,"text":"Kitchen counters and inside the fridge","vo":"Four. Kitchen counters, and inside the fridge.","query":"wiping kitchen counter"},
+{"n":5,"text":"Floors, especially with winter salt","vo":"Five. Floors, especially with winter salt.","query":"mopping floor"},
+{"text":"Get these 5 right on every turnover.","vo":"Get these five right on every single turnover.","query":"tidy hotel room","min":2.0}]}

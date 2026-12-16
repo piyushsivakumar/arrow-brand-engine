@@ -1,0 +1,7 @@
+{"id":"W01-R3","series":"S5","voice":"af_heart","cta":"Cleaning for property managers in Barrie and the GTA. arrowjanitorservice.com",
+"beats":[
+{"text":"Myth: bleach cleans everything","vo":"Myth. Bleach cleans everything.","query":"cleaning spray bottle","min":2.0},
+{"text":"Fact: bleach disinfects. It doesn't remove grease or grime.","vo":"Fact. Bleach disinfects, but it doesn't remove grease or grime.","query":"greasy kitchen stove cleaning"},
+{"text":"Clean first with soap or detergent. Then disinfect.","vo":"Clean first with soap or detergent. Then disinfect.","query":"scrubbing kitchen sink"},
+{"text":"Never mix bleach with ammonia or vinegar.","vo":"And never mix bleach with ammonia or vinegar.","query":"cleaning supplies shelf"},
+{"text":"Clean, then disinfect. Every surface.","vo":"Clean, then disinfect. Every surface.","query":"clean kitchen","min":2.0}]}
