@@ -6,7 +6,7 @@ Read `rules.md` and this file. Settings: `config/settings.json`, slots: `config/
 2. `bash engine/setup.sh`
 3. Read the Drive sources in `config/accounts.json`, `config/learnings.md`, and the last two files in `config/weeks/` (don't repeat a topic or story).
 4. Research. Every fact used in a post needs a page you opened; put its link in the item's `sources` and set `factual`.
-5. Write `config/weeks/<next Monday>.json`, same shape as the latest one: R1 to R3, C1, S1 to S5, L1 to L3, G1, F1.
+5. If `config/weeks/<next Monday>.json` already exists, don't rewrite it: if its manifest shows every item sent in the current mode, just report; otherwise go to step 6. Else write `config/weeks/<next Monday>.json`, same shape as the latest one: R1 to R3, C1, S1 to S5, L1 to L3, G1, F1.
    - Reels: 7 to 9 lines, one card per line, setup, stakes, twist, payoff. `n` = narrator, `s` = mascot (with a `sparky` card and a stamp).
    - Rotate series. Made-up stories set `dramatized` and say so in the caption. Never invented reviews, numbers or client names.
 6. `TTS_VENV=$HOME/cbx python3 engine/build_week.py config/weeks/<monday>.json --mode <mode from settings.json>`
