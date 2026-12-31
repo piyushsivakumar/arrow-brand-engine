@@ -3,7 +3,7 @@
 Model: mid-size. Read `rules.md` first.
 
 1. Check `Config!PAUSE_ALL`. Stop if TRUE.
-2. Pull last week's post stats from Buffer (and Instagram Insights if available) into **Metrics**, one row per post per platform. Fill `published_at` in Pipeline.
+2. Run `python3 engine/metrics.py` and copy last week's stats (plus Instagram Insights if available) into **Metrics**, one row per post per platform. Fill `published_at` in Pipeline.
 3. Pull quote requests that came from social out of the brand's lead tracker (read-only; see `config/accounts.json`).
 4. Compare series, hook types, lengths and posting times. Label each finding.
 5. Rewrite **Learnings**: max 15 rules, each with evidence from at least 3 posts per arm; drop the weakest to add a 16th.

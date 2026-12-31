@@ -1,0 +1,156 @@
+{
+ "C1": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-1.jpg",
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-2.jpg",
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-3.jpg",
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-4.jpg",
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-5.jpg",
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-6.jpg",
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-7.jpg",
+   "/home/user/arrow-brand-engine/out/2027-01-04/C1-8.jpg"
+  ],
+  "problems": [],
+  "due": "2027-01-05T23:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1e2bb0f54f22d1be22b",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "S2": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/S2.jpg"
+  ],
+  "problems": [],
+  "due": "2027-01-05T17:30:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1d1e2ea5b4836871baf",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "S4": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/S4.jpg"
+  ],
+  "problems": [],
+  "due": "2027-01-07T17:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1d32d966fc1e36c84db",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "L1": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/L1.pdf"
+  ],
+  "problems": [],
+  "due": "2027-01-04T13:30:00+00:00",
+  "platform": "linkedin",
+  "id": "6b36d1e457624d7ef76c5b25",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "L2": {
+  "files": [],
+  "problems": [],
+  "due": "2027-01-05T13:30:00+00:00",
+  "platform": "linkedin",
+  "id": "6b36d1d71ce30ac4b7b56680",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "G1": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/G1.jpg"
+  ],
+  "problems": [],
+  "due": "2027-01-05T15:00:00+00:00",
+  "platform": "googlebusiness",
+  "id": "6b36d1d91ce30ac4b7b5691a",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "F1": {
+  "files": [],
+  "problems": [],
+  "due": "2027-01-07T00:00:00+00:00",
+  "platform": "facebook_group"
+ },
+ "R1": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/R1.mp4"
+  ],
+  "problems": [],
+  "due": "2027-01-04T17:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d156bb0f54f22d1ba32d",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "R2": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/R2.mp4"
+  ],
+  "problems": [],
+  "due": "2027-01-06T17:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1917dc5efb273e72c6d",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "R3": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/R3.mp4"
+  ],
+  "problems": [],
+  "due": "2027-01-08T17:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1c957624d7ef76c5305",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "S1": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/R1.mp4"
+  ],
+  "problems": [],
+  "due": "2027-01-04T22:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1d07dc5efb273e75641",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "S3": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/R2.mp4"
+  ],
+  "problems": [],
+  "due": "2027-01-06T22:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1d31ce30ac4b7b5640d",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "S5": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/R3.mp4"
+  ],
+  "problems": [],
+  "due": "2027-01-08T22:00:00+00:00",
+  "platform": "instagram",
+  "id": "6b36d1d51ce30ac4b7b56412",
+  "mode": "draft",
+  "status": "draft"
+ },
+ "L3": {
+  "files": [
+   "/home/user/arrow-brand-engine/out/2027-01-04/R1.mp4"
+  ],
+  "problems": [],
+  "due": "2027-01-07T13:30:00+00:00",
+  "platform": "linkedin",
+  "id": "6b36d1d8e2ea5b4836871d1b",
+  "mode": "draft",
+  "status": "draft"
+ }
+}

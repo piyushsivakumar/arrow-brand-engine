@@ -1,0 +1,5 @@
+{
+ "banned": ["guarantee", "best in", "#1 clean", "insured", "wsib", "bonded", "certified", "five-star", "5-star", "our clients say", "rated ", "janitorial service", "janitor services", "arrowjanitorservices"],
+ "limits": {"instagram": 2200, "linkedin": 1300, "googlebusiness": 1500, "facebook_group": 1500},
+ "reel_seconds": [12, 60]
+}

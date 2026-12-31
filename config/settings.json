@@ -1,0 +1,4 @@
+{
+ "_about": "draft = posts are saved in Buffer as drafts and never publish. live = posts are scheduled.",
+ "mode": "draft"
+}

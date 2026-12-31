@@ -13,12 +13,37 @@
   "font": "assets/fonts/PlusJakartaSans.ttf",
   "logo": "assets/logo.png",
   "voice": {
-    "engine": "kokoro",
-    "default_voice": "af_heart",
-    "speed": 1.08,
-    "lang": "en-us"
+    "engine": "chatterbox",
+    "narrator": {
+      "exaggeration": 0.65,
+      "cfg": 0.4
+    },
+    "mascot": {
+      "exaggeration": 0.95,
+      "cfg": 0.25,
+      "pitch": 1.33
+    }
   },
-  "reel": {"width": 1080, "height": 1920, "fps": 30, "end_card_seconds": 2.0},
-  "carousel": {"width": 1080, "height": 1350},
-  "pexels_user_agent": "arrow-reels/1.0"
+  "reel": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "end_card_seconds": 2.0
+  },
+  "carousel": {
+    "width": 1080,
+    "height": 1350
+  },
+  "pexels_user_agent": "arrow-reels/1.0",
+  "area_line": "barrie · cottage country · gta",
+  "palette": {
+    "navy": "#0b2545",
+    "navy2": "#13315c",
+    "teal": "#0fb5ae",
+    "teal2": "#0a8f8a",
+    "mint": "#e6f8f6",
+    "sky": "#eef4fb",
+    "sun": "#ffb703",
+    "red": "#e2463f"
+  }
 }

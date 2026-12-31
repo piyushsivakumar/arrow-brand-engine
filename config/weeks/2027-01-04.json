@@ -1,0 +1,462 @@
+{
+ "monday": "2027-01-04",
+ "items": {
+  "R1": {
+   "factual": true,
+   "sources": [
+    "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+   ],
+   "pill": "MYTH VS SPARKY <b>· #2</b>",
+   "endsub": "cleaning done to a checklist",
+   "cta": "send this to whoever mixes cleaners",
+   "source": "Source: CDC, “Cleaning and Disinfecting with Bleach”",
+   "extra": {
+    "1": 0.75,
+    "2": 0.3,
+    "5": 0.75,
+    "6": 0.3
+   },
+   "lines": [
+    [
+     "n",
+     "Myth: two cleaners are stronger than one."
+    ],
+    [
+     "s",
+     "Absolutely not."
+    ],
+    [
+     "n",
+     "Never mix bleach with ammonia. It can give off toxic gas."
+    ],
+    [
+     "n",
+     "In fact, don't mix bleach with any other cleaner."
+    ],
+    [
+     "n",
+     "One product at a time. Read the label. Open a window."
+    ],
+    [
+     "s",
+     "Myth busted."
+    ],
+    [
+     "n",
+     "Send this to the person who mixes everything."
+    ]
+   ],
+   "cards": [
+    {
+     "type": "card",
+     "kick": "MYTH",
+     "icon": "spray",
+     "head": "Two cleaners are stronger than one.",
+     "shake": 1
+    },
+    {
+     "type": "sparky",
+     "stamp": "ABSOLUTELY NOT.",
+     "face": "rage"
+    },
+    {
+     "type": "card",
+     "kick": "NEVER MIX",
+     "icon": "warn",
+     "head": "Bleach + ammonia",
+     "sub": "It can give off toxic gas",
+     "kickbg": "#e2463f"
+    },
+    {
+     "type": "card",
+     "kick": "ALSO",
+     "icon": "spray",
+     "head": "Bleach + any other cleaner",
+     "sub": "Just don’t",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "DO THIS",
+     "icon": "check",
+     "head": "One product at a time",
+     "sub": "Read the label · open a window",
+     "kickbg": "#0a8f8a",
+     "bg": "#e6f8f6"
+    },
+    {
+     "type": "sparky",
+     "stamp": "MYTH BUSTED.",
+     "face": "proud",
+     "stampc": "#0a8f8a"
+    },
+    {
+     "type": "card",
+     "kick": "SEND THIS",
+     "icon": "comment",
+     "head": "To your “mix everything” person",
+     "kickbg": "#0a8f8a"
+    }
+   ],
+   "text": "Stronger is not the goal. Safe is. Never mix bleach with ammonia or any other cleaner.\n\nSource: CDC.\n\n#cleaningtips #cleaninghacks #barrie #airbnbhost #cottagelife"
+  },
+  "R2": {
+   "dramatized": true,
+   "pill": "THE 11-TO-3 <b>· EP 3</b>",
+   "endsub": "turnovers for cottages and rentals",
+   "cta": "follow for episode 4",
+   "source": "A dramatized turnover story",
+   "extra": {
+    "6": 0.75,
+    "7": 0.3
+   },
+   "lines": [
+    [
+     "n",
+     "Ski weekend. Eight guests just checked out of your cottage."
+    ],
+    [
+     "n",
+     "The next family arrives at three."
+    ],
+    [
+     "n",
+     "You open the door."
+    ],
+    [
+     "n",
+     "Road salt. Across the whole floor."
+    ],
+    [
+     "n",
+     "Wet boots on the couch. Cocoa in the sink."
+    ],
+    [
+     "n",
+     "Then your phone buzzes. Can we come at one?"
+    ],
+    [
+     "s",
+     "Absolutely not."
+    ],
+    [
+     "n",
+     "Vacuum the salt. Damp mop. Dry it. Beds. Kitchen. Every line."
+    ],
+    [
+     "n",
+     "Two fifty-eight. Would you have made it?"
+    ]
+   ],
+   "cards": [
+    {
+     "type": "card",
+     "kick": "11:00 AM",
+     "icon": "snow",
+     "head": "Ski weekend checkout",
+     "sub": "8 guests"
+    },
+    {
+     "type": "card",
+     "kick": "NEXT CHECK-IN",
+     "icon": "clock",
+     "head": "3:00 PM",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "THEN",
+     "icon": "q",
+     "head": "You open the door"
+    },
+    {
+     "type": "card",
+     "kick": "PROBLEM 1",
+     "icon": "boot",
+     "head": "Road salt everywhere",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "PROBLEM 2",
+     "icon": "bed",
+     "head": "Boots on the couch",
+     "sub": "Cocoa in the sink",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "1 NEW MESSAGE",
+     "icon": "comment",
+     "head": "“Can we come at 1?”",
+     "shake": 1
+    },
+    {
+     "type": "sparky",
+     "stamp": "ABSOLUTELY NOT.",
+     "face": "rage"
+    },
+    {
+     "type": "card",
+     "kick": "THE CHECKLIST",
+     "icon": "check",
+     "head": "Vacuum · mop · dry",
+     "sub": "Beds · kitchen · bathrooms",
+     "kickbg": "#0a8f8a",
+     "bg": "#e6f8f6"
+    },
+    {
+     "type": "card",
+     "kick": "2:58 PM",
+     "icon": "clock",
+     "head": "Would you have made it?",
+     "kickbg": "#0a8f8a"
+    }
+   ],
+   "text": "The 11-to-3, episode 3: ski weekend. (A dramatized turnover story.)\n\nWhat is the worst thing guests have left on your floor?\n\n#airbnbhost #cottagerental #turnover #barrie #collingwood"
+  },
+  "R3": {
+   "factual": true,
+   "sources": [
+    "https://merrymaids.com/how-to/how-remove-salt-stains-wood-floors-or-tile"
+   ],
+   "pill": "SPARKY RATES <b>· THE MESS</b>",
+   "endsub": "cleaning done to a checklist",
+   "cta": "save this for the next snowfall",
+   "source": "Source: Merry Maids, “How to remove salt stains”",
+   "extra": {
+    "2": 0.75,
+    "3": 0.3
+   },
+   "lines": [
+    [
+     "n",
+     "Sparky rates the mess. Today: the winter entryway."
+    ],
+    [
+     "n",
+     "White crust. Grey footprints. One lonely wet sock."
+    ],
+    [
+     "s",
+     "Nine out of ten. Disgusting."
+    ],
+    [
+     "n",
+     "Step one. Vacuum the grit so it doesn't scratch."
+    ],
+    [
+     "n",
+     "Step two. Damp mop with a mild cleaner."
+    ],
+    [
+     "n",
+     "Step three. Dry it. Water is not your floor's friend."
+    ],
+    [
+     "n",
+     "Add a boot tray, and rate yourself a genius."
+    ]
+   ],
+   "cards": [
+    {
+     "type": "card",
+     "kick": "SPARKY RATES THE MESS",
+     "icon": "boot",
+     "head": "The winter entryway"
+    },
+    {
+     "type": "card",
+     "kick": "THE EVIDENCE",
+     "icon": "snow",
+     "head": "Salt crust. Footprints.",
+     "sub": "One wet sock",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "sparky",
+     "stamp": "9/10 MESS",
+     "face": "rage"
+    },
+    {
+     "type": "card",
+     "kick": "STEP 1",
+     "icon": "floor",
+     "head": "Vacuum the grit",
+     "sub": "So it doesn’t scratch",
+     "kickbg": "#0a8f8a"
+    },
+    {
+     "type": "card",
+     "kick": "STEP 2",
+     "icon": "spray",
+     "head": "Damp mop, mild cleaner",
+     "kickbg": "#0a8f8a"
+    },
+    {
+     "type": "card",
+     "kick": "STEP 3",
+     "icon": "check",
+     "head": "Dry the floor",
+     "kickbg": "#0a8f8a"
+    },
+    {
+     "type": "card",
+     "kick": "BONUS",
+     "icon": "bookmark",
+     "head": "Add a boot tray",
+     "kickbg": "#0a8f8a",
+     "bg": "#e6f8f6"
+    }
+   ],
+   "text": "Winter entryway: vacuum the grit, damp mop with a mild cleaner, then dry. In that order.\n\nWhat would you rate yours out of 10?\n\n#cleaningtips #winterhome #barrie #cottagelife"
+  },
+  "C1": {
+   "text": "Save this for your next turnover. Six steps, same order, every time.\n\nWhich one gets skipped most at your place?\n\n#airbnbhost #propertymanager #cleaningchecklist #barrie",
+   "slides": [
+    {
+     "kind": "title",
+     "kicker": "Save this",
+     "title": "The winter turnover checklist",
+     "body": "Six steps, same order, every time."
+    },
+    {
+     "kind": "point",
+     "title": "1. Bins",
+     "body": "Empty every bin, including the bathroom."
+    },
+    {
+     "kind": "point",
+     "title": "2. Beds",
+     "body": "Fresh linen. Check under each bed."
+    },
+    {
+     "kind": "point",
+     "title": "3. Kitchen",
+     "body": "Fridge, microwave, dishes, coffee maker."
+    },
+    {
+     "kind": "point",
+     "title": "4. Bathroom",
+     "body": "Toilet, shower, drain hair, mirror."
+    },
+    {
+     "kind": "point",
+     "title": "5. Restock",
+     "body": "Toilet paper, soap, coffee, bags."
+    },
+    {
+     "kind": "point",
+     "title": "6. Final walk",
+     "body": "Lights, heat, locks, photos of each room."
+    },
+    {
+     "kind": "cta",
+     "title": "Want it done for you?",
+     "body": "Turnovers and recurring cleans in Barrie, cottage country and the GTA."
+    }
+   ]
+  },
+  "S1": {
+   "reel": "R1",
+   "text": ""
+  },
+  "S2": {
+   "text": "",
+   "slide": {
+    "kind": "title",
+    "kicker": "Tip of the week",
+    "title": "Vacuum salt before you mop",
+    "body": "Grit scratches. Lift it dry first, then damp mop and dry."
+   }
+  },
+  "S3": {
+   "reel": "R2",
+   "text": ""
+  },
+  "S4": {
+   "text": "",
+   "slide": {
+    "kind": "point",
+    "title": "Winter entry check",
+    "items": [
+     "Boot tray by the door",
+     "Mat inside and out",
+     "Salt vacuumed up",
+     "Floor dried after mopping"
+    ]
+   }
+  },
+  "S5": {
+   "reel": "R3",
+   "text": ""
+  },
+  "L1": {
+   "title": "Winter lobby and entrance care",
+   "text": "Salt season is hardest on the first ten feet inside your front door.\n\nHere is a one-page routine for lobbies and entrances that a building team can start this week.\n\nWhat would you add to it?\n\narrowjanitorservice.com",
+   "slides": [
+    {
+     "kind": "title",
+     "kicker": "For property and condo managers",
+     "title": "Winter lobby and entrance care",
+     "body": "A routine for Barrie, cottage country and GTA buildings."
+    },
+    {
+     "kind": "point",
+     "title": "Catch it at the door",
+     "items": [
+      "Mats outside and inside",
+      "Long enough for several steps",
+      "Swap or extract when saturated"
+     ]
+    },
+    {
+     "kind": "point",
+     "title": "Daily in snow weeks",
+     "items": [
+      "Vacuum grit before mopping",
+      "Damp mop with a mild cleaner",
+      "Dry the floor and post signage"
+     ]
+    },
+    {
+     "kind": "point",
+     "title": "Weekly",
+     "items": [
+      "Elevator tracks and thresholds",
+      "Baseboards near entrances",
+      "Note floor damage early"
+     ]
+    },
+    {
+     "kind": "cta",
+     "title": "Need a second pair of hands?",
+     "body": "Recurring and one-off cleans for buildings. Ask for a quote."
+    }
+   ]
+  },
+  "L2": {
+   "text": "A question for property managers in the GTA and Barrie:\n\nWhen a unit turns over, how do you know it is ready?\n\nA walk-through, photos, a signed checklist, or a tenant who calls if it is not?\n\nOur view: if it is not written down, it depends on who showed up that day. A short room-by-room checklist with photos fixes most of that.\n\nWhat do you use?"
+  },
+  "L3": {
+   "reel": "R1",
+   "text": "A safety reminder worth repeating to any cleaning or maintenance team, on site in Barrie, cottage country or the GTA: never mix bleach with ammonia or other cleaners.\n\nOne product at a time, label first, ventilate.\n\nSource: CDC."
+  },
+  "G1": {
+   "text": "Airbnb and cottage turnover cleaning in Barrie and area. Between checkout and check-in we work through a room-by-room checklist: bins, beds with fresh linen, kitchen, bathrooms, floors and a final walk-through. In winter that includes salt and grit at the entrance. We serve Barrie, Innisfil, Wasaga Beach, Collingwood, Orillia and Muskoka. Request a free quote.",
+   "slide": {
+    "kicker": "Barrie and cottage country",
+    "title": "Turnover cleaning between guests",
+    "items": [
+     "Beds and linen",
+     "Kitchen and bathrooms",
+     "Floors, including winter salt",
+     "Final walk-through"
+    ]
+   }
+  },
+  "F1": {
+   "text": "Winter floor tip for anyone fighting road salt: vacuum the grit first (it scratches), then damp mop with a mild cleaner, and dry the floor right away. A boot tray by the door saves you half the work. What works at your place?"
+  }
+ }
+}
