@@ -1,0 +1,71 @@
+{
+ "_about": "Real stock photos, free for commercial use (Pexels and Unsplash licences). They are NOT our jobs: never caption them as our work, our client or a before/after. level = how bad, 1 to 10.",
+ "photos": {
+  "bed_unmade": {
+   "url": "https://images.pexels.com/photos/3231743/pexels-photo-3231743.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/messy-white-bed-linen-3231743/",
+   "what": "unmade bed, bright room",
+   "level": 2
+  },
+  "laundry": {
+   "url": "https://images.pexels.com/photos/18063446/pexels-photo-18063446.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/baskets-with-laundry-standing-on-the-floor-by-the-bed-18063446/",
+   "what": "overflowing laundry baskets",
+   "level": 3
+  },
+  "closet": {
+   "url": "https://images.pexels.com/photos/8454347/pexels-photo-8454347.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/photo-of-an-untidy-and-messy-white-wooden-closet-8454347/",
+   "what": "clothes falling out of a closet",
+   "level": 5
+  },
+  "nightstand": {
+   "url": "https://images.pexels.com/photos/6722740/pexels-photo-6722740.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/dirty-glasses-and-plates-by-the-sink-6722740/",
+   "what": "dirty glasses, tissues, old pizza",
+   "level": 6
+  },
+  "sink": {
+   "url": "https://images.pexels.com/photos/6248900/pexels-photo-6248900.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/dirty-dishes-heaped-in-kitchen-sink-6248900/",
+   "what": "burnt pan and dishes in sink",
+   "level": 6
+  },
+  "livingroom_party": {
+   "url": "https://images.pexels.com/photos/8885022/pexels-photo-8885022.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/empty-coke-bottles-left-on-table-after-party-8885022/",
+   "what": "living room after a party",
+   "level": 5
+  },
+  "party_floor": {
+   "url": "https://images.pexels.com/photos/5849002/pexels-photo-5849002.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/mess-after-new-year-party-5849002/",
+   "what": "cake, bottle and confetti on wood floor",
+   "level": 5
+  },
+  "desk_dishes": {
+   "url": "https://images.pexels.com/photos/32116008/pexels-photo-32116008.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/cluttered-desk-in-cozy-indoor-setting-32116008/",
+   "what": "desk covered in dishes and food",
+   "level": 7
+  },
+  "kids_room": {
+   "url": "https://images.pexels.com/photos/4046082/pexels-photo-4046082.jpeg?auto=compress&cs=tinysrgb&w=1400",
+   "page": "https://www.pexels.com/photo/a-white-painted-children-s-room-4046082/",
+   "what": "papers and toys on floor",
+   "level": 4
+  },
+  "bathroom_dim": {
+   "url": "https://images.unsplash.com/photo-1633465253929-0580da0f72fd?w=1400&q=80",
+   "page": "https://unsplash.com/s/photos/dirty-bathroom",
+   "what": "small dim bathroom, seat up",
+   "level": 4
+  },
+  "bathroom_filthy": {
+   "url": "https://images.unsplash.com/photo-1767385734289-527ca5b95d37?w=1400&q=80",
+   "page": "https://unsplash.com/s/photos/dirty-bathroom",
+   "what": "filthy neglected bathroom, debris on floor",
+   "level": 10
+  }
+ }
+}

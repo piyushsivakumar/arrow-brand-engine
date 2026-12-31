@@ -101,39 +101,190 @@
    "text": "Stronger is not the goal. Safe is. Never mix bleach with ammonia or any other cleaner.\n\nSource: CDC.\n\n#cleaningtips #cleaninghacks #barrie #airbnbhost #cottagelife"
   },
   "R2": {
-   "dramatized": true,
-   "pill": "THE 11-TO-3 <b>· EP 3</b>",
-   "endsub": "turnovers for cottages and rentals",
-   "cta": "follow for episode 4",
-   "source": "A dramatized turnover story",
-   "extra": {
-    "6": 0.75,
-    "7": 0.3
-   },
+   "pill": "SPARKY RATES <b>· THE MESS</b>",
+   "endsub": "from tuesday-messy to do-not-enter",
+   "cta": "comment your mess. sparky will rate it.",
+   "source": "Stock photos: Pexels, Unsplash",
    "lines": [
     [
      "n",
-     "Ski weekend. Eight guests just checked out of your cottage."
+     "Three real messes. The last one made Sparky gag."
     ],
     [
      "n",
-     "The next family arrives at three."
+     "Mess one. The bed you swear you'll make later."
+    ],
+    [
+     "s",
+     "Two out of ten. That's just a Tuesday."
     ],
     [
      "n",
-     "You open the door."
+     "Strip it. Fresh sheets. Tuck and smooth."
     ],
     [
      "n",
-     "Road salt. Across the whole floor."
+     "Mess two. The pan that's been soaking since Thursday."
+    ],
+    [
+     "s",
+     "Six out of ten. Soaking is not a plan!"
     ],
     [
      "n",
-     "Wet boots on the couch. Cocoa in the sink."
+     "Scrape it. Hot water and baking soda. Wait. Scrub."
     ],
     [
      "n",
-     "Then your phone buzzes. Can we come at one?"
+     "Mess three. The unit nobody checked on."
+    ],
+    [
+     "s",
+     "Eww! Nope. Nope. Nope!"
+    ],
+    [
+     "n",
+     "Gloves on. Window open. Clear the debris. Work top to bottom. Floor last."
+    ],
+    [
+     "s",
+     "Or call Arrow!"
+    ]
+   ],
+   "cards": [
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "WAIT FOR #3",
+     "face": "focus",
+     "zoom": [
+      1.5,
+      1.6
+     ],
+     "pos": "40% 70%"
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "kick": "MESS 1",
+     "face": "neutral"
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "kick": "MESS 1",
+     "rating": "2/10",
+     "face": "wink",
+     "zoom": [
+      1.1,
+      1.15
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "kick": "THE FIX",
+     "steps": [
+      "Strip it",
+      "Fresh sheets",
+      "Tuck + smooth"
+     ],
+     "face": "proud",
+     "zoom": [
+      1.15,
+      1.2
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "kick": "MESS 2",
+     "face": "focus"
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "kick": "MESS 2",
+     "rating": "6/10",
+     "face": "rage",
+     "zoom": [
+      1.1,
+      1.15
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "kick": "THE FIX",
+     "steps": [
+      "Scrape",
+      "Hot water + baking soda",
+      "Wait",
+      "Scrub"
+     ],
+     "face": "focus",
+     "zoom": [
+      1.15,
+      1.2
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "MESS 3",
+     "face": "focus"
+    },
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "MESS 3",
+     "rating": "11/10",
+     "face": "gross",
+     "gag": true,
+     "zoom": [
+      1.2,
+      1.45
+     ],
+     "pos": "40% 70%"
+    },
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "THE FIX",
+     "steps": [
+      "Gloves on",
+      "Window open",
+      "Clear debris",
+      "Top to bottom",
+      "Floor last"
+     ],
+     "face": "gross",
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    },
+    {
+     "type": "sparky",
+     "stamp": "OR CALL ARROW.",
+     "face": "wink",
+     "stampc": "#0a8f8a"
+    }
+   ],
+   "extra": {
+    "10": 0.75
+   },
+   "text": "Three real messes, scored by a star with a mop.\n\nMess 3 broke him.\n\nDescribe your worst one in the comments and Sparky will rate it.\n\n(Stock photos, sadly real messes.)\n\n#cleaningtok #messyroom #propertymanager #airbnbhost #barrie"
+  },
+  "R3": {
+   "pill": "SPARKY <b>· EMERGENCY</b>",
+   "endsub": "for when one hour is not enough",
+   "cta": "tag him before she gets there",
+   "source": "Stock photos: Pexels, Unsplash",
+   "lines": [
+    [
+     "n",
+     "She's coming over in one hour. And your place looks like this."
     ],
     [
      "s",
@@ -141,55 +292,49 @@
     ],
     [
      "n",
-     "Vacuum the salt. Damp mop. Dry it. Beds. Kitchen. Every line."
+     "Bathroom first. Toilet, sink, mirror. And put the seat down."
     ],
     [
      "n",
-     "Two fifty-eight. Would you have made it?"
+     "Dishes. Washed. Not hidden in the oven."
+    ],
+    [
+     "s",
+     "I checked the oven."
+    ],
+    [
+     "n",
+     "Fresh sheets."
+    ],
+    [
+     "s",
+     "For, um, good posture."
+    ],
+    [
+     "n",
+     "The clothes pile? Closet. Shut the door. Never speak of it."
+    ],
+    [
+     "n",
+     "Trash out. Window open. One candle. It's a date, not a seance."
+    ],
+    [
+     "s",
+     "Guest-ready!"
+    ],
+    [
+     "n",
+     "If she asks, you always live like this."
     ]
    ],
    "cards": [
     {
-     "type": "card",
-     "kick": "11:00 AM",
-     "icon": "snow",
-     "head": "Ski weekend checkout",
-     "sub": "8 guests"
-    },
-    {
-     "type": "card",
-     "kick": "NEXT CHECK-IN",
-     "icon": "clock",
-     "head": "3:00 PM",
-     "kickbg": "#13315c"
-    },
-    {
-     "type": "card",
-     "kick": "THEN",
-     "icon": "q",
-     "head": "You open the door"
-    },
-    {
-     "type": "card",
-     "kick": "PROBLEM 1",
-     "icon": "boot",
-     "head": "Road salt everywhere",
-     "kickbg": "#13315c"
-    },
-    {
-     "type": "card",
-     "kick": "PROBLEM 2",
-     "icon": "bed",
-     "head": "Boots on the couch",
-     "sub": "Cocoa in the sink",
-     "kickbg": "#13315c"
-    },
-    {
-     "type": "card",
-     "kick": "1 NEW MESSAGE",
-     "icon": "comment",
-     "head": "“Can we come at 1?”",
-     "shake": 1
+     "type": "photo",
+     "photo": "livingroom_party",
+     "timer": "60:00",
+     "kick": "CODE RED",
+     "face": "focus",
+     "pos": "22% 60%"
     },
     {
      "type": "sparky",
@@ -197,119 +342,94 @@
      "face": "rage"
     },
     {
-     "type": "card",
-     "kick": "THE CHECKLIST",
-     "icon": "check",
-     "head": "Vacuum · mop · dry",
-     "sub": "Beds · kitchen · bathrooms",
-     "kickbg": "#0a8f8a",
-     "bg": "#e6f8f6"
+     "type": "photo",
+     "photo": "bathroom_dim",
+     "timer": "55:00",
+     "steps": [
+      "Toilet",
+      "Sink + mirror",
+      "SEAT DOWN"
+     ],
+     "face": "focus"
     },
     {
-     "type": "card",
-     "kick": "2:58 PM",
-     "icon": "clock",
-     "head": "Would you have made it?",
-     "kickbg": "#0a8f8a"
-    }
-   ],
-   "text": "The 11-to-3, episode 3: ski weekend. (A dramatized turnover story.)\n\nWhat is the worst thing guests have left on your floor?\n\n#airbnbhost #cottagerental #turnover #barrie #collingwood"
-  },
-  "R3": {
-   "factual": true,
-   "sources": [
-    "https://merrymaids.com/how-to/how-remove-salt-stains-wood-floors-or-tile"
-   ],
-   "pill": "SPARKY RATES <b>· THE MESS</b>",
-   "endsub": "cleaning done to a checklist",
-   "cta": "save this for the next snowfall",
-   "source": "Source: Merry Maids, “How to remove salt stains”",
-   "extra": {
-    "2": 0.75,
-    "3": 0.3
-   },
-   "lines": [
-    [
-     "n",
-     "Sparky rates the mess. Today: the winter entryway."
-    ],
-    [
-     "n",
-     "White crust. Grey footprints. One lonely wet sock."
-    ],
-    [
-     "s",
-     "Nine out of ten. Disgusting."
-    ],
-    [
-     "n",
-     "Step one. Vacuum the grit so it doesn't scratch."
-    ],
-    [
-     "n",
-     "Step two. Damp mop with a mild cleaner."
-    ],
-    [
-     "n",
-     "Step three. Dry it. Water is not your floor's friend."
-    ],
-    [
-     "n",
-     "Add a boot tray, and rate yourself a genius."
-    ]
-   ],
-   "cards": [
-    {
-     "type": "card",
-     "kick": "SPARKY RATES THE MESS",
-     "icon": "boot",
-     "head": "The winter entryway"
+     "type": "photo",
+     "photo": "sink",
+     "timer": "40:00",
+     "kick": "DISHES",
+     "face": "neutral"
     },
     {
-     "type": "card",
-     "kick": "THE EVIDENCE",
-     "icon": "snow",
-     "head": "Salt crust. Footprints.",
-     "sub": "One wet sock",
-     "kickbg": "#13315c"
+     "type": "photo",
+     "photo": "sink",
+     "timer": "39:58",
+     "kick": "WE KNOW.",
+     "face": "rage",
+     "zoom": [
+      1.3,
+      1.4
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "timer": "25:00",
+     "kick": "FRESH SHEETS",
+     "face": "neutral"
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "timer": "24:59",
+     "kick": "POSTURE.",
+     "face": "wink",
+     "zoom": [
+      1.2,
+      1.3
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "closet",
+     "timer": "12:00",
+     "kick": "THE CLOSET",
+     "face": "focus"
+    },
+    {
+     "type": "photo",
+     "photo": "livingroom_party",
+     "timer": "05:00",
+     "steps": [
+      "Trash out",
+      "Window open",
+      "ONE candle"
+     ],
+     "face": "focus",
+     "zoom": [
+      1.2,
+      1.3
+     ],
+     "pos": "22% 60%"
     },
     {
      "type": "sparky",
-     "stamp": "9/10 MESS",
-     "face": "rage"
+     "stamp": "GUEST-READY.",
+     "face": "proud",
+     "stampc": "#0a8f8a"
     },
     {
-     "type": "card",
-     "kick": "STEP 1",
-     "icon": "floor",
-     "head": "Vacuum the grit",
-     "sub": "So it doesn’t scratch",
-     "kickbg": "#0a8f8a"
-    },
-    {
-     "type": "card",
-     "kick": "STEP 2",
-     "icon": "spray",
-     "head": "Damp mop, mild cleaner",
-     "kickbg": "#0a8f8a"
-    },
-    {
-     "type": "card",
-     "kick": "STEP 3",
-     "icon": "check",
-     "head": "Dry the floor",
-     "kickbg": "#0a8f8a"
-    },
-    {
-     "type": "card",
-     "kick": "BONUS",
-     "icon": "bookmark",
-     "head": "Add a boot tray",
-     "kickbg": "#0a8f8a",
-     "bg": "#e6f8f6"
+     "type": "photo",
+     "photo": "bed_unmade",
+     "timer": "00:00",
+     "kick": "ACT NATURAL",
+     "face": "wink"
     }
    ],
-   "text": "Winter entryway: vacuum the grit, damp mop with a mild cleaner, then dry. In that order.\n\nWhat would you rate yours out of 10?\n\n#cleaningtips #winterhome #barrie #cottagelife"
+   "extra": {
+    "1": 0.75,
+    "9": 0.75
+   },
+   "text": "One hour. One star. One very suspicious closet.\n\nTag the friend who needs this tonight.\n\n(Stock photos.)\n\n#datenight #cleaninghacks #messyroom #cleantok #barrie"
   },
   "C1": {
    "text": "Save this for your next turnover. Six steps, same order, every time.\n\nWhich one gets skipped most at your place?\n\n#airbnbhost #propertymanager #cleaningchecklist #barrie",

@@ -12,6 +12,7 @@ def sparky(pid, props=True):
         'rage': f'<path d="M150 158 L190 176 M250 158 L210 176" stroke="{NAVY}" stroke-width="10" stroke-linecap="round"/><ellipse cx="172" cy="198" rx="16" ry="12" fill="{NAVY}"/><ellipse cx="228" cy="198" rx="16" ry="12" fill="{NAVY}"/><path d="M174 248 L186 238 L200 248 L214 238 L226 248" stroke="{NAVY}" stroke-width="8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>',
         'focus': f'<path d="M152 170 L190 178 M248 170 L210 178" stroke="{NAVY}" stroke-width="9" stroke-linecap="round"/>' + eye(172) + eye(228) + f'<path d="M184 244 L216 244" stroke="{NAVY}" stroke-width="8" stroke-linecap="round"/><path d="M216 244 Q228 262 236 246" fill="#ff8a8a"/>',
         'wink': eye(170) + f'<path d="M212 192 Q230 176 248 192" stroke="{NAVY}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M172 232 Q200 262 228 232" stroke="{NAVY}" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="146" cy="226" rx="14" ry="8" fill="#ff8a5c" opacity=".7"/><ellipse cx="254" cy="226" rx="14" ry="8" fill="#ff8a5c" opacity=".7"/>',
+        'gross': f'<path d="M100 200 Q150 120 200 150 Q250 120 300 200 Q250 290 200 300 Q150 290 100 200 Z" fill="#8bc34a" opacity=".75"/><path d="M152 180 L188 196 L152 208 M248 180 L212 196 L248 208" stroke="{NAVY}" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M166 240 Q183 226 200 240 Q217 254 234 240" stroke="{NAVY}" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M196 243 Q198 284 214 282 Q230 278 224 246 Z" fill="#ff6b7d" stroke="{NAVY}" stroke-width="5"/>',
         'proud': f'<path d="M152 196 Q170 174 188 196 M212 196 Q230 174 248 196" stroke="{NAVY}" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M172 232 Q200 268 228 232 Z" fill="{NAVY}"/><ellipse cx="146" cy="226" rx="14" ry="8" fill="#ff8a5c" opacity=".7"/><ellipse cx="254" cy="226" rx="14" ry="8" fill="#ff8a5c" opacity=".7"/>',
     }
     faces = ''.join(f'<g id="{pid}-{k}" style="opacity:{1 if k=="neutral" else 0}">{v}</g>' for k, v in ex.items())
@@ -39,7 +40,7 @@ def sparky(pid, props=True):
             f'{faces}</svg>')
 
 
-FACES = ['neutral', 'rage', 'focus', 'wink', 'proud']
+FACES = ['neutral', 'rage', 'focus', 'wink', 'proud', 'gross']
 def setface(pid, face, t):
     return ''.join(f'tl.set("#{pid}-{k}",{{opacity:{1 if k==face else 0}}},{t:.2f});' for k in FACES)
 

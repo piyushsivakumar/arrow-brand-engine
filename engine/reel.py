@@ -7,6 +7,32 @@ P_ = BRAND['palette']
 NAVY, NAVY2, TEAL, TEAL2, MINT, SKY, SUN, RED = (P_[k] for k in ('navy','navy2','teal','teal2','mint','sky','sun','red'))
 
 
+def photo(i, cd, st, en, t):
+    """Full-screen real photo with a reacting mascot. Optional: kick, timer, rating, steps[], face, gag."""
+    pid = f'p{i}'
+    steps = cd.get('steps', [])
+    h = (f'<div id="{pid}" class="photo clip" data-start="{st:.2f}" data-duration="{en-st:.2f}">'
+         f'<div id="{pid}-im" class="im" style="background-image:url(assets/{cd["file"]});background-position:{cd.get("pos","50% 50%")}"></div>'
+         f'<div class="shade"></div><div id="{pid}-sick" class="sick"></div>')
+    if cd.get('kick'): h += f'<div class="pk">{cd["kick"]}</div>'
+    if cd.get('timer'): h += f'<div id="{pid}-tm" class="tm">{cd["timer"]}</div>'
+    if cd.get('rating'): h += f'<div id="{pid}-rt" class="rt">{cd["rating"]}</div>'
+    if steps: h += '<div class="st">' + ''.join(f'<div id="{pid}-s{k}">{x}</div>' for k, x in enumerate(steps)) + '</div>'
+    h += f'<div id="{pid}-ms" class="ms">{sparky("m"+pid)}</div></div>\n'
+    z0, z1 = cd.get('zoom', [1.0, 1.1])
+    js = [f'tl.fromTo("#{pid}-im",{{scale:{z0}}},{{scale:{z1},duration:{en-st:.2f},ease:"none"}},{st:.2f});',
+          setface('m' + pid, cd.get('face', 'neutral'), st),
+          f'tl.fromTo("#{pid}-ms",{{y:30}},{{y:0,duration:.25,ease:"back.out(2)"}},{st:.2f});']
+    if cd.get('timer'): js.append(f'tl.fromTo("#{pid}-tm",{{scale:1.4}},{{scale:1,duration:.3}},{st:.2f});')
+    if cd.get('rating'): js.append(f'tl.fromTo("#{pid}-rt",{{scale:3,opacity:0,rotation:-20}},{{scale:1,opacity:1,rotation:-7,duration:.22,ease:"power4.in"}},{t+0.2:.2f});')
+    for k in range(len(steps)):
+        js.append(f'tl.fromTo("#{pid}-s{k}",{{x:-40,opacity:0}},{{x:0,opacity:1,duration:.2}},{t+k*(en-t)*0.8/len(steps):.2f});')
+    if cd.get('gag'):
+        js.append(f'tl.to("#{pid}-sick",{{opacity:.75,duration:.15,yoyo:true,repeat:5}},{t:.2f});tl.fromTo("#{pid}",{{x:0}},{{x:22,duration:.05,yoyo:true,repeat:15}},{t:.2f});'
+                  f'tl.fromTo("#{pid}-ms",{{scale:1,rotation:0}},{{scale:1.7,rotation:-14,duration:.18,transformOrigin:"100% 100%"}},{t+0.05:.2f});')
+    return h, js
+
+
 def build(C, L, P):
     """C = reel spec (pill, cards, cta...), L = [{who,text,dur}], P = project folder with assets/."""
     EXTRA={int(k):v for k,v in C.get("extra",{}).items()}
@@ -24,10 +50,10 @@ def build(C, L, P):
         if cur: chunks.append(cur)
         tt=s;k=0
         for c,ch in enumerate(chunks):
-            cd=l['dur']*sum(len(w)+1 for w in ch)/tot; cls='cap spk' if l['who']=='s' else 'cap'; spans='';wt=tt
+            cd=l['dur']*sum(len(w)+1 for w in ch)/tot; onp=C['cards'][i]['type']=='photo'; cls='cap spk' if l['who']=='s' else ('cap onp' if onp else 'cap'); spans='';wt=tt
             for w in ch:
                 wd=l['dur']*(len(w)+1)/tot; spans+=f'<span class="w" id="w{i}_{k}">{html.escape(w)}</span> '
-                hi='#ffffff' if l['who']=='s' else TEAL2; base=SUN if l['who']=='s' else NAVY
+                hi='#ffffff' if l['who']=='s' else (SUN if onp else TEAL2); base=SUN if l['who']=='s' else ('#ffffff' if onp else NAVY)
                 caps_js.append(f'tl.fromTo("#w{i}_{k}",{{scale:.8,opacity:.35}},{{scale:1.14,opacity:1,color:"{hi}",duration:.07}},{wt:.2f});tl.to("#w{i}_{k}",{{scale:1,color:"{base}",duration:.1}},{wt+wd:.2f});')
                 wt+=wd;k+=1
             dur=cd+(0.25 if c==len(chunks)-1 else 0)
@@ -35,11 +61,15 @@ def build(C, L, P):
     ICON=json.load(open(os.path.join(CONFIG_DIR,'icons.json')))
     cards='';js=[]
     cards_list=C['cards']  # index-> card or "sparky"
-    sp_lines=[i for i,l in enumerate(L) if l['who']=='s']
+    sp_lines=[i for i,c in enumerate(cards_list) if c['type']=='sparky']
     for i,cd in enumerate(cards_list):
         st=S[i]-0.05; en=(S[i+1]-0.05) if i+1<len(L) else ENDCARD
         if cd.get('hold'): en=S[i+cd['hold']]-0.05 if i+cd['hold']<len(L) else ENDCARD
         if cd['type']=='sparky':
+            continue
+        if cd['type']=='photo':
+            if i+1<len(L) and cards_list[i+1]['type']=='sparky': en=S[i+1]-0.75
+            h,j=photo(i,cd,st,en,S[i]); cards+=h; js+=j
             continue
         bg=cd.get('bg','#fff'); fg=cd.get('fg',NAVY)
         icon=ICON.get(cd.get('icon',''),'')
@@ -65,6 +95,8 @@ def build(C, L, P):
     # sfx
     sfx=[('whoosh',0.05)]
     for i,cd in enumerate(cards_list):
+        if cd.get('gag'): sfx+=[('gag',S[i]),('buzz',S[i]+0.05)]
+        if cd.get('rating'): sfx.append(('stamp',S[i]+0.3))
         if cd['type']=='sparky': sfx+= [('ding2',S[i]-0.75),('thud',S[i]-0.3),('stamp',S[i]+0.15)]
         else: sfx.append((cd.get('sfx','pop'),S[i]-0.03))
     sfx.append(('ding2',ENDCARD+0.2))
@@ -96,10 +128,22 @@ html,body{{width:1080px;height:1920px;overflow:hidden;background:{SKY};font-fami
 .stamp{{position:absolute;left:0;width:100%;top:1080px;text-align:center;font-size:92px;font-weight:800;opacity:0;z-index:45;white-space:nowrap}}
 .stamp{{border:none}}
 #flash{{position:absolute;inset:0;background:#fff;opacity:0;z-index:60}}
-.src{{position:absolute;left:0;width:100%;top:1810px;text-align:center;font-size:28px;font-weight:600;color:#6b7789;z-index:40}}
+.src{{position:absolute;left:0;width:100%;top:1810px;text-align:center;font-size:28px;font-weight:700;color:#fff;text-shadow:0 0 6px #0b2545,0 0 6px #0b2545,0 0 3px #0b2545;z-index:40}}
 .cap{{top:1330px;left:80px;right:80px;bottom:auto;height:auto;text-align:center;font-weight:800;font-size:70px;line-height:1.16;z-index:50;color:{NAVY};text-shadow:4px 4px 0 #fff,-4px -4px 0 #fff,4px -4px 0 #fff,-4px 4px 0 #fff}}
 .cap.spk2{{}}
 .cap.spk{{left:80px;width:auto;height:auto;top:1330px;color:{SUN};text-shadow:4px 4px 0 {NAVY},-4px -4px 0 {NAVY},4px -4px 0 {NAVY},-4px 4px 0 {NAVY}}}
+.cap.onp{{color:#fff;text-shadow:4px 4px 0 {NAVY},-4px -4px 0 {NAVY},4px -4px 0 {NAVY},-4px 4px 0 {NAVY}}}
+.photo{{overflow:hidden;background:{NAVY};z-index:20}}
+.photo .im{{position:absolute;inset:-60px;background-size:cover}}
+.photo .shade{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,37,69,.55) 0,rgba(11,37,69,0) 28%,rgba(11,37,69,0) 55%,rgba(11,37,69,.75) 100%)}}
+.photo .sick{{position:absolute;inset:0;background:#7bb51d;mix-blend-mode:multiply;opacity:0}}
+.photo .pk{{position:absolute;left:70px;top:380px;background:{RED};color:#fff;font-weight:800;font-size:56px;padding:14px 36px;border-radius:22px}}
+.photo .tm{{position:absolute;right:70px;top:226px;background:#fff;color:{RED};font-weight:800;font-size:64px;padding:12px 34px;border-radius:22px;font-variant-numeric:tabular-nums}}
+.photo .rt{{position:absolute;left:60px;top:500px;background:{SUN};color:{NAVY};font-weight:800;font-size:130px;line-height:1;padding:24px 44px;border-radius:36px;border:10px solid #fff}}
+.photo .st{{position:absolute;left:70px;top:520px;width:640px;background:rgba(255,255,255,.95);border-radius:32px;padding:30px 36px;font-weight:800;font-size:50px;line-height:1.2;color:{NAVY}}}
+.photo .st div{{padding:12px 0 12px 62px;position:relative}}
+.photo .st div:before{{content:"";position:absolute;left:0;top:20px;width:38px;height:38px;border-radius:50%;background:{TEAL}}}
+.photo .ms{{position:absolute;right:40px;top:890px;width:360px;height:380px}}
 .w{{display:inline-block;margin:0 8px}}
 .big{{position:absolute;left:0;width:100%;text-align:center;font-weight:800}}
 </style></head><body>

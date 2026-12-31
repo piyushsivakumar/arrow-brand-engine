@@ -2,6 +2,8 @@
 import os, subprocess
 
 SFX = {
+    'gag': "0.6*sin(2*PI*(230*t-150*t*t)+4*sin(2*PI*13*t))*exp(-3*t)",
+    'buzz': "0.25*(gt(sin(2*PI*110*t),0)-0.5)*lt(t,0.4)",
     'pop': "0.6*sin(2*PI*(500+900*t)*t)*exp(-28*t)",
     'whoosh': "0.35*(random(0)-0.5)*sin(PI*t/0.45)*2",
     'ding2': "0.3*(sin(2*PI*1046*t)+sin(2*PI*1568*t))*exp(-6*t)",

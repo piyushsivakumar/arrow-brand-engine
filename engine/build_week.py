@@ -5,7 +5,7 @@ Usage: python3 engine/build_week.py config/weeks/<monday>.json --mode none|draft
 Writes <out>/manifest.json and <out>/digest.md. Re-running skips items already sent in the same mode; a new mode replaces the earlier copy.
 Copy <out>/manifest.json to config/weeks/<monday>.manifest.json and commit it, so a later run on a fresh machine knows the post ids.
 """
-import argparse, datetime as dt, json, os, shutil, subprocess, sys
+import argparse, datetime as dt, json, os, shutil, subprocess, sys, urllib.request
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +40,18 @@ def voice(reels, out):
         subprocess.run([TTS_PY, os.path.join(HERE, 'voice.py'), *args], check=True)
 
 
+def fetch_photos(it, assets):
+    """Photo cards name a photo in config/photos.json; it is downloaded, never committed."""
+    lib = json.load(open(os.path.join(CONFIG_DIR, 'photos.json')))['photos']
+    for c in it['cards']:
+        if c['type'] == 'photo':
+            c['file'] = c['photo'] + '.jpg'
+            dst = os.path.join(assets, c['file'])
+            if not os.path.exists(dst):
+                req = urllib.request.Request(lib[c['photo']]['url'], headers={'User-Agent': 'brand-engine/1.0'})
+                open(dst, 'wb').write(urllib.request.urlopen(req, timeout=60).read())
+
+
 def render_reel(key, it, out):
     folder = os.path.join(out, key)
     assets = os.path.join(folder, 'assets')
@@ -49,6 +61,7 @@ def render_reel(key, it, out):
     lines = json.load(open(os.path.join(assets, 'lines.json')))
     if len(it['cards']) != len(lines):
         raise ValueError(f'{key}: {len(it["cards"])} cards for {len(lines)} lines')
+    fetch_photos(it, assets)
     reel_mod.build(it, lines, folder)
     mp4 = os.path.join(out, key + '.mp4')
     subprocess.run(['npx', '-y', 'hyperframes@0.10.46', 'render', '-o', mp4], cwd=folder, check=True, timeout=1500)
