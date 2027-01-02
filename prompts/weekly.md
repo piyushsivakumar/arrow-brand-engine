@@ -10,6 +10,7 @@ Read `rules.md` and this file. Settings: `config/settings.json`, slots: `config/
    - Reels: 7 to 9 lines, one card per line, setup, stakes, twist, payoff. `n` = narrator, `s` = mascot (with a `sparky` card and a stamp).
    - Each week: at least one comedy reel from `config/bank.json` (Friday slot), and one "rates the mess" reel using real photos.
    - Photo cards: `{"type":"photo","photo":<name in config/photos.json>}` with optional `kick`, `timer`, `rating`, `steps`, `face`, `gag`, `zoom`, `pos`. Mix mild to awful; use `gag` with `face: gross` once, on the worst. Add new photos to `config/photos.json` only from Pexels or Unsplash, look at each one, no people, and always label them stock, never as our jobs.
+   - LinkedIn captions: the first line carries the post. Write it first: under 60 characters, one idea, a surprise, risk or sharp opinion the reader has to finish. Then a blank line, short lines, a numbered takeaway and one question at the end. Never open with a greeting, a label ("A safety reminder") or a question to a group. Everything in the hook must be true and sourced.
    - Comedy stays clean enough for a property manager to see. The cleaning steps must be real.
    - Rotate series. Made-up stories set `dramatized` and say so in the caption. Never invented reviews, numbers or client names.
 6. `TTS_VENV=$HOME/cbx python3 engine/build_week.py config/weeks/<monday>.json --mode <mode from settings.json>`
