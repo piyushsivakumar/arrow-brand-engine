@@ -19,4 +19,5 @@ Read `rules.md` and this file. Settings: `config/settings.json`, slots: `config/
 8. Items held by a gate: rewrite once and rebuild with `--only KEY`. Still held: leave it out and say why.
 9. Copy `out/<monday>/manifest.json` to `config/weeks/<monday>.manifest.json`; commit and push it with the week spec. Run log row in the sheet.
 10. Post the digest to the owner: what posts when, attached `out/<monday>/digest.md` and reel files (copy them to the project files), and the Facebook group text in full so it can be pasted.
+    The owner does not need to approve it: in live mode posts go out as scheduled, and he replies only to change something.
     In draft mode say plainly that nothing will publish.

@@ -1,6 +1,6 @@
 """Builds one week from a spec file: render, quality-check, then send to Buffer.
 
-Usage: python3 engine/build_week.py config/weeks/<monday>.json --mode none|draft|live [--only R1,C1] [--out DIR]
+Usage: python3 engine/build_week.py config/weeks/<monday>.json --mode none|draft|live [--only R1,C1] [--out DIR] [--reuse]
   none  render and check only      draft  save to Buffer as drafts (nothing publishes)      live  schedule
 Writes <out>/manifest.json and <out>/digest.md. Re-running skips items already sent in the same mode; a new mode replaces the earlier copy.
 Copy <out>/manifest.json to config/weeks/<monday>.manifest.json and commit it, so a later run on a fresh machine knows the post ids.
@@ -133,6 +133,7 @@ def main():
     ap.add_argument('--mode', choices=['none', 'draft', 'live'], default='none')
     ap.add_argument('--only', default='')
     ap.add_argument('--out', default='')
+    ap.add_argument('--reuse', action='store_true', help='send the files already built and approved instead of rendering again')
     a = ap.parse_args()
     spec = json.load(open(a.spec))
     monday = spec['monday']
@@ -154,7 +155,10 @@ def main():
             made[k] = (rec['files'], [])
             continue
         try:
-            files, problems = make(k, it, spec, out, made)
+            if a.reuse and rec.get('files') is not None and not rec.get('problems') and all(os.path.exists(f) for f in rec['files']):
+                files, problems = rec['files'], gates.text(it, platform)
+            else:
+                files, problems = make(k, it, spec, out, made)
             made[k] = (files, problems)
             when = due(monday, k)
             rec.update(files=files, problems=problems, due=when.isoformat(), platform=platform)

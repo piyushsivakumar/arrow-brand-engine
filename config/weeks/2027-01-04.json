@@ -4,12 +4,13 @@
   "R1": {
    "factual": true,
    "sources": [
-    "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-with-bleach.html"
+    "https://www.cdc.gov/mold-health/about/index.html",
+    "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
    ],
    "pill": "MYTH VS SPARKY <b>· #2</b>",
    "endsub": "cleaning done to a checklist",
    "cta": "send this to whoever mixes cleaners",
-   "source": "Source: CDC, “Cleaning and Disinfecting with Bleach”",
+   "source": "Source: CDC, cdc.gov/mold-health",
    "extra": {
     "1": 0.75,
     "2": 0.3,
@@ -513,7 +514,7 @@
   },
   "L1": {
    "title": "Winter lobby and entrance care",
-   "text": "Salt season is hardest on the first ten feet inside your front door.\n\nHere is a one-page routine for lobbies and entrances that a building team can start this week.\n\nWhat would you add to it?\n\narrowjanitorservice.com",
+   "text": "Your mop could be scratching your lobby floor.\n\nRoad salt and ice melt have sharp, gritty edges. Mop before you pick them up, and you drag them across the finish.\n\nThe fix is the order you do it in:\n\n1. Vacuum or dust mop the grit\n2. Damp mop with a mild cleaner\n3. Dry the floor\n\nThe full winter routine is in the PDF: what to do at the door, every day and every week.\n\nSend it to whoever looks after your entrance. What does your lobby floor look like by February?\n\narrowjanitorservice.com",
    "slides": [
     {
      "kind": "title",
@@ -553,14 +554,23 @@
      "title": "Need a second pair of hands?",
      "body": "Recurring and one-off cleans for buildings. Ask for a quote."
     }
+   ],
+   "factual": true,
+   "sources": [
+    "https://www.imperialdade.com/blog/best-hard-floor-practices-for-winter"
    ]
   },
   "L2": {
-   "text": "A question for property managers in the GTA and Barrie:\n\nWhen a unit turns over, how do you know it is ready?\n\nA walk-through, photos, a signed checklist, or a tenant who calls if it is not?\n\nOur view: if it is not written down, it depends on who showed up that day. A short room-by-room checklist with photos fixes most of that.\n\nWhat do you use?"
+   "text": "Your new tenant should not be your cleaning inspector.\n\nBut when nobody checks the unit before handover, that’s the job they get.\n\nThey open the oven. They look in the tub. Then they call you.\n\nThree things to ask for before the keys change hands:\n\n1. A room-by-room checklist, filled in\n2. A photo of every room\n3. The name of whoever did the final walk-through\n\nIf it isn’t written down, “clean” depends on who showed up that day.\n\nProperty managers in Barrie and the GTA: how do you know a unit is ready? Walk-through, photos, checklist, or crossed fingers?"
   },
   "L3": {
    "reel": "R1",
-   "text": "A safety reminder worth repeating to any cleaning or maintenance team, on site in Barrie, cottage country or the GTA: never mix bleach with ammonia or other cleaners.\n\nOne product at a time, label first, ventilate.\n\nSource: CDC."
+   "text": "Two bottles in your supply closet can make a poisonous gas.\n\nOne is bleach. The other is anything with ammonia in it.\n\nIt’s an easy mistake to make. Someone wants a stronger clean, so they pour one on top of the other.\n\nThree rules worth taping inside the closet door:\n\n1. Never mix bleach with any other cleaner\n2. Read the label first\n3. Open a window or door\n\nWho on your team needs to see this before their next shift?\n\nSource: CDC.",
+   "factual": true,
+   "sources": [
+    "https://www.cdc.gov/mold-health/about/index.html",
+    "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
+   ]
   },
   "G1": {
    "text": "Airbnb and cottage turnover cleaning in Barrie and area. Between checkout and check-in we work through a room-by-room checklist: bins, beds with fresh linen, kitchen, bathrooms, floors and a final walk-through. In winter that includes salt and grit at the entrance. We serve Barrie, Innisfil, Wasaga Beach, Collingwood, Orillia and Muskoka. Request a free quote.",
