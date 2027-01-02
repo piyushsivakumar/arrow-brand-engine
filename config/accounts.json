@@ -8,16 +8,24 @@
     "note": "Separate from Piyush's personal Buffer (the Buffer connector in Claude is the personal one). Free plan, 3 channels."
   },
   "channels": {
-    "instagram": {"handle": "arrowjanitorservice", "format": "reels only", "per_week": 3},
-    "facebook": {"page_id": "61597438079437", "format": "reels", "per_week": 3},
-    "linkedin": {"type": "company page", "status": "not confirmed created as of 2026-12-14", "per_week": 3},
-    "google_business_profile": {"status": "exists, needs verification"}
+    "instagram": {
+      "handle": "arrowjanitorservice"
+    },
+    "linkedin": {
+      "type": "company page, connected in Buffer 2026-12-31"
+    },
+    "google_business_profile": {
+      "status": "verified, connected in Buffer"
+    },
+    "facebook": {
+      "note": "groups only, pasted by the owner; no Page posts"
+    }
   },
   "drive": {
     "folder_name": "06 Social Engine",
     "folder_id": "18Hpfai5d6eMCExTbk7-AZybc34zZYTzM",
-    "brand_bible_doc": "1spxVgo1XyW2aI3T2c1JsWLjsB5CrZjInhC0R4AI40wY",
-    "format_and_hook_library_doc": "1Q_MEyw0-LHXQsu0RPDDxMfS4X9B-bY1j9Y0-8lxW0pA",
+    "brand_bible_doc": "1to2pLoJlIRskSM6FIGnsrf0Fq12yQH8so9aAkTfaeBQ",
+    "format_and_hook_library_doc": "1EQ7NFucmKD9Kn7bMGgicxNKYXLdeD8LAKUUnQh0GIsQ",
     "learnings_doc": "1zde3lAK27PkLLqECal4DiyXy62iJMm6eN3QUMWqDirA",
     "engine_rules_doc": "1hTOa8PNuORFqTe2JvKloq5KEQ9Q6rniLKURuGn6cmHU",
     "content_calendar_sheet": "1j68uJTBU0YTDDNbODmYHKFqTEeAV9kobMOUicQoLBOY",

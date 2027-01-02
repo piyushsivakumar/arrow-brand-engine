@@ -1,0 +1,133 @@
+{
+ "_about": "Ready scripts and series ideas for coming weeks. Move an item into a week file when used, then delete it here.",
+ "ready": {
+  "11-to-3-ep3": {
+   "dramatized": true,
+   "pill": "THE 11-TO-3 <b>· EP 3</b>",
+   "endsub": "turnovers for cottages and rentals",
+   "cta": "follow for episode 4",
+   "source": "A dramatized turnover story",
+   "extra": {
+    "6": 0.75,
+    "7": 0.3
+   },
+   "lines": [
+    [
+     "n",
+     "Ski weekend. Eight guests just checked out of your cottage."
+    ],
+    [
+     "n",
+     "The next family arrives at three."
+    ],
+    [
+     "n",
+     "You open the door."
+    ],
+    [
+     "n",
+     "Road salt. Across the whole floor."
+    ],
+    [
+     "n",
+     "Wet boots on the couch. Cocoa in the sink."
+    ],
+    [
+     "n",
+     "Then your phone buzzes. Can we come at one?"
+    ],
+    [
+     "s",
+     "Absolutely not."
+    ],
+    [
+     "n",
+     "Vacuum the salt. Damp mop. Dry it. Beds. Kitchen. Every line."
+    ],
+    [
+     "n",
+     "Two fifty-eight. Would you have made it?"
+    ]
+   ],
+   "cards": [
+    {
+     "type": "card",
+     "kick": "11:00 AM",
+     "icon": "snow",
+     "head": "Ski weekend checkout",
+     "sub": "8 guests"
+    },
+    {
+     "type": "card",
+     "kick": "NEXT CHECK-IN",
+     "icon": "clock",
+     "head": "3:00 PM",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "THEN",
+     "icon": "q",
+     "head": "You open the door"
+    },
+    {
+     "type": "card",
+     "kick": "PROBLEM 1",
+     "icon": "boot",
+     "head": "Road salt everywhere",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "PROBLEM 2",
+     "icon": "bed",
+     "head": "Boots on the couch",
+     "sub": "Cocoa in the sink",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "1 NEW MESSAGE",
+     "icon": "comment",
+     "head": "“Can we come at 1?”",
+     "shake": 1
+    },
+    {
+     "type": "sparky",
+     "stamp": "ABSOLUTELY NOT.",
+     "face": "rage"
+    },
+    {
+     "type": "card",
+     "kick": "THE CHECKLIST",
+     "icon": "check",
+     "head": "Vacuum · mop · dry",
+     "sub": "Beds · kitchen · bathrooms",
+     "kickbg": "#0a8f8a",
+     "bg": "#e6f8f6"
+    },
+    {
+     "type": "card",
+     "kick": "2:58 PM",
+     "icon": "clock",
+     "head": "Would you have made it?",
+     "kickbg": "#0a8f8a"
+    }
+   ],
+   "text": "The 11-to-3, episode 3: ski weekend. (A dramatized turnover story.)\n\nWhat is the worst thing guests have left on your floor?\n\n#airbnbhost #cottagerental #turnover #barrie #collingwood"
+  }
+ },
+ "comedy_series": "Sparky Emergency: a relatable panic, a countdown clock, real stock photos, one deadpan mascot joke per 2 lines, a cleaning order that really works, one tag-a-friend line.",
+ "comedy_ideas": [
+  "Landlord inspection in 30 minutes",
+  "Mother-in-law texts \"here in 10\"",
+  "Nature documentary: the pan that has soaked for 12 days",
+  "Crime scene: who killed this living room?",
+  "Sparky breaks up with your 8-month-old sponge",
+  "Rating my ex's bathroom",
+  "Airbnb host at 2:59 PM, told like a heist movie",
+  "You said \"make yourself at home\" and they did",
+  "Sunday scaries: hungover cleanup in slow motion",
+  "Job interview on Zoom: only clean what the camera sees"
+ ]
+}

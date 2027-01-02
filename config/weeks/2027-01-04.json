@@ -1,0 +1,592 @@
+{
+ "monday": "2027-01-04",
+ "items": {
+  "R1": {
+   "factual": true,
+   "sources": [
+    "https://www.cdc.gov/mold-health/about/index.html",
+    "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
+   ],
+   "pill": "MYTH VS SPARKY <b>· #2</b>",
+   "endsub": "cleaning done to a checklist",
+   "cta": "send this to whoever mixes cleaners",
+   "source": "Source: CDC, cdc.gov/mold-health",
+   "extra": {
+    "1": 0.75,
+    "2": 0.3,
+    "5": 0.75,
+    "6": 0.3
+   },
+   "lines": [
+    [
+     "n",
+     "Myth: two cleaners are stronger than one."
+    ],
+    [
+     "s",
+     "Absolutely not."
+    ],
+    [
+     "n",
+     "Never mix bleach with ammonia. It can give off toxic gas."
+    ],
+    [
+     "n",
+     "In fact, don't mix bleach with any other cleaner."
+    ],
+    [
+     "n",
+     "One product at a time. Read the label. Open a window."
+    ],
+    [
+     "s",
+     "Myth busted."
+    ],
+    [
+     "n",
+     "Send this to the person who mixes everything."
+    ]
+   ],
+   "cards": [
+    {
+     "type": "card",
+     "kick": "MYTH",
+     "icon": "spray",
+     "head": "Two cleaners are stronger than one.",
+     "shake": 1
+    },
+    {
+     "type": "sparky",
+     "stamp": "ABSOLUTELY NOT.",
+     "face": "rage"
+    },
+    {
+     "type": "card",
+     "kick": "NEVER MIX",
+     "icon": "warn",
+     "head": "Bleach + ammonia",
+     "sub": "It can give off toxic gas",
+     "kickbg": "#e2463f"
+    },
+    {
+     "type": "card",
+     "kick": "ALSO",
+     "icon": "spray",
+     "head": "Bleach + any other cleaner",
+     "sub": "Just don’t",
+     "kickbg": "#13315c"
+    },
+    {
+     "type": "card",
+     "kick": "DO THIS",
+     "icon": "check",
+     "head": "One product at a time",
+     "sub": "Read the label · open a window",
+     "kickbg": "#0a8f8a",
+     "bg": "#e6f8f6"
+    },
+    {
+     "type": "sparky",
+     "stamp": "MYTH BUSTED.",
+     "face": "proud",
+     "stampc": "#0a8f8a"
+    },
+    {
+     "type": "card",
+     "kick": "SEND THIS",
+     "icon": "comment",
+     "head": "To your “mix everything” person",
+     "kickbg": "#0a8f8a"
+    }
+   ],
+   "text": "Stronger is not the goal. Safe is. Never mix bleach with ammonia or any other cleaner.\n\nSource: CDC.\n\n#cleaningtips #cleaninghacks #barrie #airbnbhost #cottagelife"
+  },
+  "R2": {
+   "pill": "SPARKY RATES <b>· THE MESS</b>",
+   "endsub": "from tuesday-messy to do-not-enter",
+   "cta": "comment your mess. sparky will rate it.",
+   "source": "Stock photos: Pexels, Unsplash",
+   "lines": [
+    [
+     "n",
+     "Three real messes. The last one made Sparky gag."
+    ],
+    [
+     "n",
+     "Mess one. The bed you swear you'll make later."
+    ],
+    [
+     "s",
+     "Two out of ten. That's just a Tuesday."
+    ],
+    [
+     "n",
+     "Strip it. Fresh sheets. Tuck and smooth."
+    ],
+    [
+     "n",
+     "Mess two. The pan that's been soaking since Thursday."
+    ],
+    [
+     "s",
+     "Six out of ten. Soaking is not a plan!"
+    ],
+    [
+     "n",
+     "Scrape it. Hot water and baking soda. Wait. Scrub."
+    ],
+    [
+     "n",
+     "Mess three. The unit nobody checked on."
+    ],
+    [
+     "s",
+     "Eww! Nope. Nope. Nope!"
+    ],
+    [
+     "n",
+     "Gloves on. Window open. Clear the debris. Work top to bottom. Floor last."
+    ],
+    [
+     "s",
+     "Or call Arrow!"
+    ]
+   ],
+   "cards": [
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "WAIT FOR #3",
+     "face": "focus",
+     "zoom": [
+      1.5,
+      1.6
+     ],
+     "pos": "40% 70%"
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "kick": "MESS 1",
+     "face": "neutral"
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "kick": "MESS 1",
+     "rating": "2/10",
+     "face": "wink",
+     "zoom": [
+      1.1,
+      1.15
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "kick": "THE FIX",
+     "steps": [
+      "Strip it",
+      "Fresh sheets",
+      "Tuck + smooth"
+     ],
+     "face": "proud",
+     "zoom": [
+      1.15,
+      1.2
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "kick": "MESS 2",
+     "face": "focus"
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "kick": "MESS 2",
+     "rating": "6/10",
+     "face": "rage",
+     "zoom": [
+      1.1,
+      1.15
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "kick": "THE FIX",
+     "steps": [
+      "Scrape",
+      "Hot water + baking soda",
+      "Wait",
+      "Scrub"
+     ],
+     "face": "focus",
+     "zoom": [
+      1.15,
+      1.2
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "MESS 3",
+     "face": "focus"
+    },
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "MESS 3",
+     "rating": "11/10",
+     "face": "gross",
+     "gag": true,
+     "zoom": [
+      1.2,
+      1.45
+     ],
+     "pos": "40% 70%"
+    },
+    {
+     "type": "photo",
+     "photo": "bathroom_filthy",
+     "kick": "THE FIX",
+     "steps": [
+      "Gloves on",
+      "Window open",
+      "Clear debris",
+      "Top to bottom",
+      "Floor last"
+     ],
+     "face": "gross",
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    },
+    {
+     "type": "sparky",
+     "stamp": "OR CALL ARROW.",
+     "face": "wink",
+     "stampc": "#0a8f8a"
+    }
+   ],
+   "extra": {
+    "10": 0.75
+   },
+   "text": "Three real messes, scored by a star with a mop.\n\nMess 3 broke him.\n\nDescribe your worst one in the comments and Sparky will rate it.\n\n(Stock photos, sadly real messes.)\n\n#cleaningtok #messyroom #propertymanager #airbnbhost #barrie"
+  },
+  "R3": {
+   "pill": "SPARKY <b>· EMERGENCY</b>",
+   "endsub": "for when one hour is not enough",
+   "cta": "tag him before she gets there",
+   "source": "Stock photos: Pexels, Unsplash",
+   "lines": [
+    [
+     "n",
+     "She's coming over in one hour. And your place looks like this."
+    ],
+    [
+     "s",
+     "Absolutely not."
+    ],
+    [
+     "n",
+     "Bathroom first. Toilet, sink, mirror. And put the seat down."
+    ],
+    [
+     "n",
+     "Dishes. Washed. Not hidden in the oven."
+    ],
+    [
+     "s",
+     "I checked the oven."
+    ],
+    [
+     "n",
+     "Fresh sheets."
+    ],
+    [
+     "s",
+     "For, um, good posture."
+    ],
+    [
+     "n",
+     "The clothes pile? Closet. Shut the door. Never speak of it."
+    ],
+    [
+     "n",
+     "Trash out. Window open. One candle. It's a date, not a seance."
+    ],
+    [
+     "s",
+     "Guest-ready!"
+    ],
+    [
+     "n",
+     "If she asks, you always live like this."
+    ]
+   ],
+   "cards": [
+    {
+     "type": "photo",
+     "photo": "livingroom_party",
+     "timer": "60:00",
+     "kick": "CODE RED",
+     "face": "focus",
+     "pos": "22% 60%"
+    },
+    {
+     "type": "sparky",
+     "stamp": "ABSOLUTELY NOT.",
+     "face": "rage"
+    },
+    {
+     "type": "photo",
+     "photo": "bathroom_dim",
+     "timer": "55:00",
+     "steps": [
+      "Toilet",
+      "Sink + mirror",
+      "SEAT DOWN"
+     ],
+     "face": "focus"
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "timer": "40:00",
+     "kick": "DISHES",
+     "face": "neutral"
+    },
+    {
+     "type": "photo",
+     "photo": "sink",
+     "timer": "39:58",
+     "kick": "WE KNOW.",
+     "face": "rage",
+     "zoom": [
+      1.3,
+      1.4
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "timer": "25:00",
+     "kick": "FRESH SHEETS",
+     "face": "neutral"
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "timer": "24:59",
+     "kick": "POSTURE.",
+     "face": "wink",
+     "zoom": [
+      1.2,
+      1.3
+     ]
+    },
+    {
+     "type": "photo",
+     "photo": "closet",
+     "timer": "12:00",
+     "kick": "THE CLOSET",
+     "face": "focus"
+    },
+    {
+     "type": "photo",
+     "photo": "livingroom_party",
+     "timer": "05:00",
+     "steps": [
+      "Trash out",
+      "Window open",
+      "ONE candle"
+     ],
+     "face": "focus",
+     "zoom": [
+      1.2,
+      1.3
+     ],
+     "pos": "22% 60%"
+    },
+    {
+     "type": "sparky",
+     "stamp": "GUEST-READY.",
+     "face": "proud",
+     "stampc": "#0a8f8a"
+    },
+    {
+     "type": "photo",
+     "photo": "bed_unmade",
+     "timer": "00:00",
+     "kick": "ACT NATURAL",
+     "face": "wink"
+    }
+   ],
+   "extra": {
+    "1": 0.75,
+    "9": 0.75
+   },
+   "text": "One hour. One star. One very suspicious closet.\n\nTag the friend who needs this tonight.\n\n(Stock photos.)\n\n#datenight #cleaninghacks #messyroom #cleantok #barrie"
+  },
+  "C1": {
+   "text": "Save this for your next turnover. Six steps, same order, every time.\n\nWhich one gets skipped most at your place?\n\n#airbnbhost #propertymanager #cleaningchecklist #barrie",
+   "slides": [
+    {
+     "kind": "title",
+     "kicker": "Save this",
+     "title": "The winter turnover checklist",
+     "body": "Six steps, same order, every time."
+    },
+    {
+     "kind": "point",
+     "title": "1. Bins",
+     "body": "Empty every bin, including the bathroom."
+    },
+    {
+     "kind": "point",
+     "title": "2. Beds",
+     "body": "Fresh linen. Check under each bed."
+    },
+    {
+     "kind": "point",
+     "title": "3. Kitchen",
+     "body": "Fridge, microwave, dishes, coffee maker."
+    },
+    {
+     "kind": "point",
+     "title": "4. Bathroom",
+     "body": "Toilet, shower, drain hair, mirror."
+    },
+    {
+     "kind": "point",
+     "title": "5. Restock",
+     "body": "Toilet paper, soap, coffee, bags."
+    },
+    {
+     "kind": "point",
+     "title": "6. Final walk",
+     "body": "Lights, heat, locks, photos of each room."
+    },
+    {
+     "kind": "cta",
+     "title": "Want it done for you?",
+     "body": "Turnovers and recurring cleans in Barrie, cottage country and the GTA."
+    }
+   ]
+  },
+  "S1": {
+   "reel": "R1",
+   "text": ""
+  },
+  "S2": {
+   "text": "",
+   "slide": {
+    "kind": "title",
+    "kicker": "Tip of the week",
+    "title": "Vacuum salt before you mop",
+    "body": "Grit scratches. Lift it dry first, then damp mop and dry."
+   }
+  },
+  "S3": {
+   "reel": "R2",
+   "text": ""
+  },
+  "S4": {
+   "text": "",
+   "slide": {
+    "kind": "point",
+    "title": "Winter entry check",
+    "items": [
+     "Boot tray by the door",
+     "Mat inside and out",
+     "Salt vacuumed up",
+     "Floor dried after mopping"
+    ]
+   }
+  },
+  "S5": {
+   "reel": "R3",
+   "text": ""
+  },
+  "L1": {
+   "title": "Winter lobby and entrance care",
+   "text": "Your mop could be scratching your lobby floor.\n\nRoad salt and ice melt have sharp, gritty edges. Mop before you pick them up, and you drag them across the finish.\n\nThe fix is the order you do it in:\n\n1. Vacuum or dust mop the grit\n2. Damp mop with a mild cleaner\n3. Dry the floor\n\nThe full winter routine is in the PDF: what to do at the door, every day and every week.\n\nSend it to whoever looks after your entrance. What does your lobby floor look like by February?\n\narrowjanitorservice.com",
+   "slides": [
+    {
+     "kind": "title",
+     "kicker": "For property and condo managers",
+     "title": "Winter lobby and entrance care",
+     "body": "A routine for Barrie, cottage country and GTA buildings."
+    },
+    {
+     "kind": "point",
+     "title": "Catch it at the door",
+     "items": [
+      "Mats outside and inside",
+      "Long enough for several steps",
+      "Swap or extract when saturated"
+     ]
+    },
+    {
+     "kind": "point",
+     "title": "Daily in snow weeks",
+     "items": [
+      "Vacuum grit before mopping",
+      "Damp mop with a mild cleaner",
+      "Dry the floor and post signage"
+     ]
+    },
+    {
+     "kind": "point",
+     "title": "Weekly",
+     "items": [
+      "Elevator tracks and thresholds",
+      "Baseboards near entrances",
+      "Note floor damage early"
+     ]
+    },
+    {
+     "kind": "cta",
+     "title": "Need a second pair of hands?",
+     "body": "Recurring and one-off cleans for buildings. Ask for a quote."
+    }
+   ],
+   "factual": true,
+   "sources": [
+    "https://www.imperialdade.com/blog/best-hard-floor-practices-for-winter"
+   ]
+  },
+  "L2": {
+   "text": "Your new tenant should not be your cleaning inspector.\n\nBut when nobody checks the unit before handover, that’s the job they get.\n\nThey open the oven. They look in the tub. Then they call you.\n\nThree things to ask for before the keys change hands:\n\n1. A room-by-room checklist, filled in\n2. A photo of every room\n3. The name of whoever did the final walk-through\n\nIf it isn’t written down, “clean” depends on who showed up that day.\n\nProperty managers in Barrie and the GTA: how do you know a unit is ready? Walk-through, photos, checklist, or crossed fingers?"
+  },
+  "L3": {
+   "reel": "R1",
+   "text": "Two bottles in your supply closet can make a poisonous gas.\n\nOne is bleach. The other is anything with ammonia in it.\n\nIt’s an easy mistake to make. Someone wants a stronger clean, so they pour one on top of the other.\n\nThree rules worth taping inside the closet door:\n\n1. Never mix bleach with any other cleaner\n2. Read the label first\n3. Open a window or door\n\nWho on your team needs to see this before their next shift?\n\nSource: CDC.",
+   "factual": true,
+   "sources": [
+    "https://www.cdc.gov/mold-health/about/index.html",
+    "https://www.cdc.gov/natural-disasters/safety/how-to-safely-clean-and-sanitize-with-bleach.html"
+   ]
+  },
+  "G1": {
+   "text": "Airbnb and cottage turnover cleaning in Barrie and area. Between checkout and check-in we work through a room-by-room checklist: bins, beds with fresh linen, kitchen, bathrooms, floors and a final walk-through. In winter that includes salt and grit at the entrance. We serve Barrie, Innisfil, Wasaga Beach, Collingwood, Orillia and Muskoka. Request a free quote.",
+   "slide": {
+    "kicker": "Barrie and cottage country",
+    "title": "Turnover cleaning between guests",
+    "items": [
+     "Beds and linen",
+     "Kitchen and bathrooms",
+     "Floors, including winter salt",
+     "Final walk-through"
+    ]
+   }
+  },
+  "F1": {
+   "text": "Winter floor tip for anyone fighting road salt: vacuum the grit first (it scratches), then damp mop with a mild cleaner, and dry the floor right away. A boot tray by the door saves you half the work. What works at your place?"
+  }
+ }
+}

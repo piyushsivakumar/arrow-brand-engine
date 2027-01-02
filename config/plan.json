@@ -1,0 +1,13 @@
+{
+ "_about": "Weekly slots. day 0 = Monday. Times are local (brand timezone).",
+ "timezone": "America/Toronto",
+ "slots": {
+  "R1": [0, "12:00", "instagram", "reel"], "R2": [2, "12:00", "instagram", "reel"], "R3": [4, "12:00", "instagram", "reel"],
+  "C1": [1, "18:00", "instagram", "carousel"],
+  "S1": [0, "17:00", "instagram", "story"], "S2": [1, "12:30", "instagram", "story"], "S3": [2, "17:00", "instagram", "story"],
+  "S4": [3, "12:00", "instagram", "story"], "S5": [4, "17:00", "instagram", "story"],
+  "L1": [0, "08:30", "linkedin", "document"], "L2": [1, "08:30", "linkedin", "post"], "L3": [3, "08:30", "linkedin", "video"],
+  "G1": [1, "10:00", "googlebusiness", "post"],
+  "F1": [2, "19:00", "facebook_group", "manual"]
+ }
+}
